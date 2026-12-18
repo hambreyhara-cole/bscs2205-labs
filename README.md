@@ -2,10 +2,6 @@
 
 **Name:** Yhara Cole Q. Hambre | **Section:** BSCS 2-____
 
-## Lab 1: My Screen Time This Week
-
-- Notebook: `Lab1_Hambre.ipynb`
-
 ## Lab 2: Canteen Food Waste
 
 - **Notebook:** `Lab2_Canteen_Hambre.ipynb`
